@@ -9,26 +9,16 @@ import {
 
 const router = express.Router();
 
-/**
- * 🗑 Get all trash items (files + folders)
- */
+// 🗑 Get trash
 router.get("/", protect, getTrashItems);
 
-/**
- * ♻ Restore file or folder
- * body: { resourceType: "file" | "folder", resourceId }
- */
+// ♻ Restore file
 router.post("/restore", protect, restoreItem);
 
-/**
- * ❌ Permanently delete file or folder
- * body: { resourceType: "file" | "folder", resourceId }
- */
-router.delete("/delete", protect, deleteItemForever);
+// ❌ Delete permanently
+router.post("/delete", protect, deleteItemForever);
 
-/**
- * 🧹 Empty trash (delete all deleted items)
- */
+// 🧹 Empty trash
 router.delete("/empty", protect, emptyTrash);
 
 export default router;
