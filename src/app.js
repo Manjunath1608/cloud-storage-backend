@@ -23,7 +23,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000",
-      "https://cloud-storage-frontend-4fs0ka3vz-manjunath-d-ss-projects.vercel.app" 
+      "https://cloud-storage-frontend-six.vercel.app"
     ],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
